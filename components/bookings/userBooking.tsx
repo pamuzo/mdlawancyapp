@@ -743,8 +743,10 @@ export default function UserBooking({
         selectedBooking={detailBooking}
       />
       {/* this is a placeholder for the list of debts cleared */}
-      <Debt debts={customerDebts} />
-      <Funding fund={customerFunding} />
+      <div className="mt-8 grid gap-6 lg:grid-cols-2">
+        <Debt debts={customerDebts} />
+        <Funding fund={customerFunding} />
+      </div>
     </div>
   );
 }
